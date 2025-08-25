@@ -1,0 +1,107 @@
+/* Reset some default styling */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #ffd6e8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Heart background using CSS */
+body::before {
+  content: '❤ ❤ ❤ ❤ ❤ ❤ ❤ ❤ ❤ ❤ ❤ ❤ ❤ ❤ ❤ ❤ ❤ ❤ ❤ ❤';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  height: 100%;
+  font-size: 2.5rem;
+  color: #ff2d7f;
+  opacity: 0.1;
+  pointer-events: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: center;
+  animation: heartmove 20s linear infinite;
+  z-index: 0;
+}
+
+@keyframes heartmove {
+  0% {
+    transform: translateX(-50%) translateY(0);
+  }
+  100% {
+    transform: translateX(-50%) translateY(-100%);
+  }
+}
+
+.container {
+  position: relative;
+  background: white;
+  padding: 40px 60px;
+  border-radius: 25px;
+  box-shadow: 0 0 25px rgba(255, 45, 127, 0.3);
+  max-width: 450px;
+  text-align: center;
+  z-index: 1;
+}
+
+h1 {
+  color: #d82d76;
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+}
+
+.message {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.photo {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 15px rgba(255, 45, 127, 0.5);
+  margin-bottom: 20px;
+  filter: drop-shadow(0 3px 5px rgba(255, 45, 127, 0.4));
+}
+
+.quote {
+  font-style: italic;
+  color: #777;
+  font-size: 1.1rem;
+}
+
+#music-button {
+  margin-top: 25px;
+  padding: 12px 30px;
+  background-color: #ff2d7f;
+  border: none;
+  border-radius: 25px;
+  color: white;
+  font-size: 1.1rem;
+  cursor: pointer;
+  box-shadow: 0 5px 10px rgba(255, 45, 127, 0.3);
+  transition: background-color 0.3s ease;
+}
+
+#music-button:hover {
+  background-color: #d01e5d;
+}
+
+
+
+

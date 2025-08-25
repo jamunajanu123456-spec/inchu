@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bestie Surprise</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Hey Bestie! 💕</h1>
+    <p class="message">Just a small surprise to make you smile! 😊</p>
+    <img src="friend/friends.jpeg" alt="Friend's Photo" class="photo" />
+    <p class="quote"><em>You make life more beautiful just by being in it. Never change! 🌷</em></p>
+
+    <button id="music-button">🎵 Play Music</button>
+    <audio id="bg-music" loop>
+      <source src="music/music.mp3" type="audio/mpeg" />
+    </audio>
+  </div>
+
+  <script>
+    const music = document.getElementById('bg-music');
+    const button = document.getElementById('music-button');
+    let isPlaying = false;
+
+    button.addEventListener('click', () => {
+      if (isPlaying) {
+        music.pause();
+        button.textContent = '🎵 Play Music';
+      } else {
+        music.play();
+        button.textContent = '⏸️ Pause Music';
+      }
+      isPlaying = !isPlaying;
+    });
+  </script>
+</body>
+</html>
+
+
+
+
+
+
